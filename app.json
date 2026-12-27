@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Towed Car Finder",
+    "slug": "towed-car-finder",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "towedcarfinder",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1663c7"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.valdemar.towedcarfinder",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.valdemar.towedcarfinder",
+      "adaptiveIcon": {
+        "backgroundColor": "#1663c7",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "websiteUrl": "https://muse.ai/s/towed-car-finder-xry78mnxqxgxjxun/YQPPLIT5qExg0bIiu1p3QRwn3545RgLlW93Ixa3r7ow",
+      "eas": {
+        "projectId": "REPLACE_WITH_EAS_PROJECT_ID_AFTER_EAS_INIT"
+      }
+    }
+  }
+}
