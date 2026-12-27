@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "Towed Car Finder",
-    "slug": "towed-car-finder",
+    "slug": "towed-car-finder-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -35,8 +35,9 @@
     "extra": {
       "websiteUrl": "https://muse.ai/s/towed-car-finder-xry78mnxqxgxjxun/YQPPLIT5qExg0bIiu1p3QRwn3545RgLlW93Ixa3r7ow",
       "eas": {
-        "projectId": "REPLACE_WITH_EAS_PROJECT_ID_AFTER_EAS_INIT"
+        "projectId": "9273beb0-d47f-402a-a800-1b67718c4d13"
       }
-    }
+    },
+    "owner": "valmar100s-team"
   }
 }
