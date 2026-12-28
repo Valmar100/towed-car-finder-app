@@ -1294,6 +1294,50 @@
   "alias": "relocated relocation"
  },
  {
+  "id": "us-il-peoria",
+  "name": "Peoria",
+  "state": "IL",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Peoria, IL, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Peoria Police non-emergency at 309-673-4521 and ask whether the vehicle was towed or impounded. Lot: Not published on official pages found. No official online tow lookup was found. Verified December 28, 2026.",
+  "status": "Pending",
+  "lookupUrl": null,
+  "agencyUrl": "https://peoriagov.org/243/Emergency-Communications-Center-ECC",
+  "contacts": [
+   {
+    "label": "Peoria tow line",
+    "value": "Police non-emergency 309-673-4521",
+    "address": "Not published on official pages found"
+   }
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "alias": "peoria"
+ },
+ {
+  "id": "us-il-rockford",
+  "name": "Rockford",
+  "state": "IL",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Rockford, IL, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Rockford Police non-emergency at 815-966-2900 and ask whether the vehicle was towed or impounded. Police tows use rotating wrecker licensees; no single published impound lot or tow/storage fee was found on official pages. No official online tow lookup was found. Verified December 28, 2026.",
+  "status": "Pending",
+  "lookupUrl": null,
+  "agencyUrl": "https://www.rockfordil.gov/248/Inoperable-Abandoned-Vehicles",
+  "contacts": [
+   {
+    "label": "Rockford tow line",
+    "value": "Police non-emergency 815-966-2900",
+    "address": "Rotating wrecker licensees \u2014 no single published lot"
+   }
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "alias": "rockford"
+ },
+ {
   "id": "us-in-fort-wayne",
   "name": "Fort Wayne",
   "state": "IN",
@@ -1931,6 +1975,28 @@
   "inputs": "Plate and state, VIN or tow details",
   "provider": "Autura / AutoReturn",
   "alias": "KCMO KCPD"
+ },
+ {
+  "id": "us-mo-springfield",
+  "name": "Springfield",
+  "state": "MO",
+  "group": "City",
+  "label": "Phone lookup",
+  "scope": "Towed-vehicle lookup for Springfield, MO, synced from the Towed Car Finder directory. Private-property tows and repossessions may not be covered.",
+  "note": "Call Springfield Police at 417-864-1810. Custody tows go to Henry's Towing, 2806 S. Farm Road 115, Brookline, MO. Get a release form first from Springfield Police HQ, 321 E. Chestnut Expwy., during lobby hours; bring government photo ID and proof of ownership; tow fees are paid directly to Henry's Towing. No official online tow lookup was found. Verified December 28, 2026.",
+  "status": "Pending",
+  "lookupUrl": null,
+  "agencyUrl": "https://www.springfieldmo.gov/988/Obtain-My-Impounded-Vehicle",
+  "contacts": [
+   {
+    "label": "Springfield tow line",
+    "value": "417-864-1810",
+    "address": "Henry's Towing, 2806 S. Farm Road 115, Brookline, MO"
+   }
+  ],
+  "inputs": "Call with plate or VIN",
+  "provider": null,
+  "alias": "springfield mo"
  },
  {
   "id": "us-mo-st-louis-city-tows",

@@ -1,7 +1,7 @@
 # Store listing pack — Towed Car Finder
 
 Copy-paste ready for App Store Connect and Google Play Console.
-Counts below match the bundled app data (182 listings, 49 public online
+Counts below match the bundled app data (185 listings, 49 public online
 lookups, all 50 states + DC). The website directory currently shows 151
 cities; the app bundles the fuller TowScout-synced dataset.
 
@@ -18,7 +18,7 @@ Car gone? Empty curb, no car — now what?
 Towed Car Finder points you to your city's official tow lookup or the right
 phone number to call, so you don't guess which lot has your car.
 
-• Search 182 U.S. city and county listings across all 50 states + DC
+• Search 185 U.S. city and county listings across all 50 states + DC
 • 49 cities with an official online lookup — check live tow status by plate or VIN
 • Tap-to-call police non-emergency, impound lot, and tow desk numbers
 • Lot addresses, what to bring, and release notes where published

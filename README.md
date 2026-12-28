@@ -3,7 +3,7 @@
 Simple native Expo (React Native, SDK 58) app connected to the Towed Car Finder
 website. Native screens, not a WebView wrapper: city search, live-status list,
 city detail with tap-to-call and official lookup links, and a link to the full
-website. Directory data (182 listings, 49 with a public online lookup) is
+website. Directory data (185 listings, 49 with a public online lookup) is
 bundled in `src/data/cities.json` and works offline.
 
 - Bundle ID / package: `com.valdemar.towedcarfinder` (changeable in `app.json`
